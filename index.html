@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OWS Intelligence — one platform for the store, the stock, the books and the replies</title>
+<meta name="description" content="OWS Intelligence is the business platform from OWS Solutions: storefront, orders, stock across branches, purchasing, finance and an AI sales agent on WhatsApp and Telegram, all on one set of records.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
+<link rel="apple-touch-icon" href="favicon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem("owsi-theme"),s=localStorage.getItem("owsi-theme-set");if(s!=="1"||(t!=="dark"&&t!=="light"))t="dark";document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand" aria-label="OWS Intelligence home">
+      <span class="brand-mark">OWS</span><span class="brand-name">Intelligence</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <a href="#what" data-i18n="nav.what">What it does</a>
+      <a href="#modules" data-i18n="nav.modules">Modules</a>
+      <a href="#ai" data-i18n="nav.ai">AI agent</a>
+      <a href="#demo" data-i18n="nav.demo">Live demo</a>
+      <a href="#plans" data-i18n="nav.plans">Plans</a>
+      <a href="#start" data-i18n="nav.start">Create a company</a>
+      <a href="#contact" class="nav-cta-mobile btn btn-primary btn-nav" data-i18n="cta.start">Create your company</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme" data-i18n-aria="aria.theme">
+        <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6"/></svg>
+        <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.4 8.4 0 1 0 10.2 10.2z"/></svg>
+      </button>
+      <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to Arabic" data-i18n-aria="aria.lang">العربية</button>
+      <a href="#contact" class="btn btn-primary btn-nav" data-i18n="cta.start">Create your company</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menu" aria-expanded="false" data-i18n-aria="aria.menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="hero-kicker" data-i18n="hero.kicker">OWS Intelligence · the product of OWS Solutions</span>
+      <h1 data-i18n="hero.title">Run the whole business from one set of records.</h1>
+      <p class="lead" data-i18n="hero.lead">Storefront, orders, stock in every branch, purchasing, the books and the customer conversations in one platform, with an AI sales agent that answers on WhatsApp and Telegram and hands over to your team when it should.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="https://ows-intelligence-demo.onrender.com/demo/owner" target="_blank" rel="noopener" data-i18n="cta.demo">Try the live demo</a>
+        <a class="btn btn-ghost" href="#modules" data-i18n="cta.modules">See the modules</a>
+      </div>
+      <p class="hero-note" data-i18n="hero.note">The demo opens as a store owner on sample data. It is not a signup, and after a quiet spell it can take about a minute to wake.</p>
+      <div class="shot hero-shot">
+        <div class="shot-bar"><i></i><i></i><i></i><span>OWS Intelligence · Overview · live demo, sample data</span></div>
+        <img src="shot-overview.png" width="1356" height="847" alt="The OWS Intelligence overview screen: revenue, confirmed orders, average order value, customers, stock alerts and orders by status.">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="what">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="what.eyebrow">The platform</p>
+        <h2 data-i18n="what.title">One place for work that used to sit in five tools.</h2>
+        <p class="lead" data-i18n="what.lead">Every screen works on the same records. An order moves stock, writes the customer's history and shows up in the reports without anyone copying numbers between systems.</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <h3 data-i18n="what.sell.h">Sell</h3>
+          <p data-i18n="what.sell.p">A storefront and a catalogue with variants, prices and stock, taking orders from the website and from the conversations your customers already use.</p>
+          <ul class="tags">
+            <li data-i18n="tag.storefront">Storefront</li>
+            <li data-i18n="tag.variants">Variants</li>
+            <li data-i18n="tag.orders">Orders</li>
+            <li data-i18n="tag.coupons">Coupons</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3 data-i18n="what.stock.h">Stock</h3>
+          <p data-i18n="what.stock.p">Stock per branch with bins and counts, a full stock ledger, transfers between branches and receiving against purchase orders.</p>
+          <ul class="tags">
+            <li data-i18n="tag.branches">Branches</li>
+            <li data-i18n="tag.bins">Bins &amp; counts</li>
+            <li data-i18n="tag.ledger">Stock ledger</li>
+            <li data-i18n="tag.procurement">Procurement</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3 data-i18n="what.money.h">Money</h3>
+          <p data-i18n="what.money.p">Double-entry books inside the same platform: chart of accounts, journal, trial balance, statements, receivables and payables.</p>
+          <ul class="tags">
+            <li data-i18n="tag.accounts">Chart of accounts</li>
+            <li data-i18n="tag.journal">Journal</li>
+            <li data-i18n="tag.statements">Statements</li>
+            <li data-i18n="tag.arap">AR / AP</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3 data-i18n="what.answer.h">Answer</h3>
+          <p data-i18n="what.answer.p">An AI sales agent on WhatsApp and Telegram that knows your catalogue, quotes a price, checks an order and hands the conversation to a person.</p>
+          <ul class="tags">
+            <li data-i18n="tag.whatsapp">WhatsApp</li>
+            <li data-i18n="tag.telegram">Telegram</li>
+            <li data-i18n="tag.handover">Handover</li>
+            <li data-i18n="tag.knowledge">Knowledge base</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="modules">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="modules.eyebrow">Modules</p>
+        <h2 data-i18n="modules.title">What is inside, screen by screen.</h2>
+        <p class="lead" data-i18n="modules.lead">Modules are switched on per company, so a business only sees the parts it uses. This is the list as it stands in the product today.</p>
+      </div>
+      <div class="modules">
+        <article class="module">
+          <h3 data-i18n="mod.commerce.h">Commerce</h3>
+          <p class="sub" data-i18n="mod.commerce.sub">Selling, online and in person</p>
+          <ul>
+            <li data-i18n="mod.commerce.1">Storefront and website builder</li>
+            <li data-i18n="mod.commerce.2">Products, variants, pictures, colours and sizes</li>
+            <li data-i18n="mod.commerce.3">Orders with statuses, returns and cancellations</li>
+            <li data-i18n="mod.commerce.4">Coupons, gift cards and store credit</li>
+            <li data-i18n="mod.commerce.5">Loyalty points and tiers</li>
+            <li data-i18n="mod.commerce.6">Reviews, abandoned carts, upsell and conversion screens</li>
+          </ul>
+        </article>
+        <article class="module">
+          <h3 data-i18n="mod.stock.h">Inventory &amp; branches</h3>
+          <p class="sub" data-i18n="mod.stock.sub">Where the stock is and where it went</p>
+          <ul>
+            <li data-i18n="mod.stock.1">Branches with their own stock</li>
+            <li data-i18n="mod.stock.2">Bins and stock counts</li>
+            <li data-i18n="mod.stock.3">Stock ledger for every movement</li>
+            <li data-i18n="mod.stock.4">Branch transfers</li>
+            <li data-i18n="mod.stock.5">Procurement: suppliers, purchase orders, receiving</li>
+            <li data-i18n="mod.stock.6">Unmet demand and reorder points</li>
+          </ul>
+        </article>
+        <article class="module">
+          <h3 data-i18n="mod.crm.h">Customers &amp; CRM</h3>
+          <p class="sub" data-i18n="mod.crm.sub">Who buys, and who stopped</p>
+          <ul>
+            <li data-i18n="mod.crm.1">Customer records with phone, address and order history</li>
+            <li data-i18n="mod.crm.2">RFM segments: champions, loyal, new, at risk, lost</li>
+            <li data-i18n="mod.crm.3">Conversations from the connected channels</li>
+            <li data-i18n="mod.crm.4">Bookings and group messages</li>
+            <li data-i18n="mod.crm.5">Price lists per customer</li>
+            <li data-i18n="mod.crm.6">Import from a file or a spreadsheet</li>
+          </ul>
+        </article>
+        <article class="module">
+          <h3 data-i18n="mod.fin.h">Finance</h3>
+          <p class="sub" data-i18n="mod.fin.sub">The books, written by the same sales</p>
+          <ul>
+            <li data-i18n="mod.fin.1">Chart of accounts with a configurable tree</li>
+            <li data-i18n="mod.fin.2">Journal entries, ledger and trial balance</li>
+            <li data-i18n="mod.fin.3">Profit and loss, balance sheet, cash flow</li>
+            <li data-i18n="mod.fin.4">Receivables, payables and payments</li>
+            <li data-i18n="mod.fin.5">Fixed assets and monthly depreciation</li>
+            <li data-i18n="mod.fin.6">Period close and bank-statement reconciliation</li>
+          </ul>
+        </article>
+        <article class="module">
+          <h3 data-i18n="mod.ai.h">AI &amp; automation</h3>
+          <p class="sub" data-i18n="mod.ai.sub">The part that does the routine work</p>
+          <ul>
+            <li data-i18n="mod.ai.1">AI sales agent on WhatsApp and Telegram</li>
+            <li data-i18n="mod.ai.2">Knowledge base and a switch for every tool it may use</li>
+            <li data-i18n="mod.ai.3">Draft mode with human handover</li>
+            <li data-i18n="mod.ai.4">Automations: when, if, then</li>
+            <li data-i18n="mod.ai.5">Daily summary, alerts and chat with your own data</li>
+            <li data-i18n="mod.ai.6">Bot understanding and data-quality checks</li>
+          </ul>
+        </article>
+        <article class="module">
+          <h3 data-i18n="mod.rep.h">Reports &amp; analytics</h3>
+          <p class="sub" data-i18n="mod.rep.sub">The numbers, without an export</p>
+          <ul>
+            <li data-i18n="mod.rep.1">Overview of revenue, orders, customers and stock alerts</li>
+            <li data-i18n="mod.rep.2">Analytics with a date range and a comparison period</li>
+            <li data-i18n="mod.rep.3">Top products and sales by channel</li>
+            <li data-i18n="mod.rep.4">CSV and Excel exports for orders, items and customers</li>
+            <li data-i18n="mod.rep.5">Scheduled reports by email</li>
+            <li data-i18n="mod.rep.6">Team, usage and audit history in Control Center</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ai">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow" data-i18n="ai.eyebrow">The AI layer</p>
+        <h2 data-i18n="ai.title">The agent answers. The rules do the rest.</h2>
+        <p class="lead" data-i18n="ai.lead">The agent replies from your own catalogue, prices and order data, not from general web knowledge, and it works inside limits you set.</p>
+        <ul class="checklist">
+          <li data-i18n="ai.1">Every tool it may use is a switch: search products, product details, suggest alternatives, price quote, order status, prepare order, cancel draft, hand over to staff.</li>
+          <li data-i18n="ai.2">Draft mode is the default. Replies wait for a person until you turn auto-reply on.</li>
+          <li data-i18n="ai.3">Automations run as steps: when something happens, if the conditions hold, then act.</li>
+          <li data-i18n="ai.4">A monthly AI budget per company with a hard cap, prompt caching, model routing and a fallback answer that needs no model at all.</li>
+          <li data-i18n="ai.5">Conversation history, human handover and an audit log for what the agent did.</li>
+        </ul>
+      </div>
+      <div class="split-media">
+        <div class="shot">
+          <div class="shot-bar"><i></i><i></i><i></i><span>Automations · live demo</span></div>
+          <img src="shot-automations.png" width="1356" height="847" alt="The automations builder in OWS Intelligence: a when step for order status changed, an if step with conditions, and a then step that sends an in-app notification.">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="who">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="who.eyebrow">Who it is for</p>
+        <h2 data-i18n="who.title">Built for the business that sells in more than one place.</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3 data-i18n="who.1.h">Shops and online stores</h3>
+          <p data-i18n="who.1.p">A catalogue, orders, returns, stock in each branch and the customer's history, instead of a spreadsheet next to a chat app next to a shipping note.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="who.2.h">Businesses starting out</h3>
+          <p data-i18n="who.2.p">The same platform from the first product: put the catalogue in, connect the channels you sell on, and the reports exist from day one.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="who.3.h">Teams with a shop and a stockroom</h3>
+          <p data-i18n="who.3.p">Owner, manager and staff accounts with their own permissions, one record for stock, and an audit trail of who changed what.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="inside">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="inside.eyebrow">Inside the product</p>
+        <h2 data-i18n="inside.title">Captured from the live demo, not drawn.</h2>
+        <p class="lead" data-i18n="inside.lead">Every image on this page is a screenshot of the running product with its sample data.</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <div class="shot">
+            <div class="shot-bar"><i></i><i></i><i></i><span>Orders</span></div>
+            <img src="shot-orders.png" width="1356" height="847" alt="The orders screen: order numbers with status, total, items and actions to process, ship, cancel or return.">
+          </div>
+          <figcaption data-i18n="inside.1">Orders with their status, total and items, and the next action on each one.</figcaption>
+        </figure>
+        <figure>
+          <div class="shot">
+            <div class="shot-bar"><i></i><i></i><i></i><span>Analytics</span></div>
+            <img src="shot-analytics.png" width="1356" height="847" alt="The analytics screen: revenue, orders, average order value, items sold, new and repeat customers, cancel rate, stock value, gross profit and margin.">
+          </div>
+          <figcaption data-i18n="inside.2">Revenue, margin, stock value and repeat customers over a chosen period, compared with the one before it.</figcaption>
+        </figure>
+        <figure>
+          <div class="shot">
+            <div class="shot-bar"><i></i><i></i><i></i><span>Customers</span></div>
+            <img src="shot-customers.png" width="1356" height="847" alt="The customers screen with RFM segments (champions, loyal, new, at risk, lost) and a customer list with phone, address and order count.">
+          </div>
+          <figcaption data-i18n="inside.3">Customers sorted into segments, with the phone and address the orders were delivered to.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="demo">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 data-i18n="demo.title">Open the demo. It is the real product.</h2>
+          <p data-i18n="demo.p">No form and no password: the demo opens straight into the owner's view of a sample store, with orders, stock, customers and the AI settings already in place.</p>
+        </div>
+        <div class="band-actions">
+          <a class="btn btn-primary" href="https://ows-intelligence-demo.onrender.com/demo/owner" target="_blank" rel="noopener" data-i18n="demo.cta">Open the live demo</a>
+          <p class="band-note" data-i18n="demo.note">Free hosting, so it sleeps when nobody uses it. The first load can take about a minute, then it is normal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="plans">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="plans.eyebrow">Plans</p>
+        <h2 data-i18n="plans.title">Three plans, one platform.</h2>
+        <p class="lead" data-i18n="plans.lead">The plans differ in how much they allow, not in what the product can do. Prices are not published yet.</p>
+      </div>
+      <div class="plans">
+        <article class="plan">
+          <h3 data-i18n="plan.starter">Starter</h3>
+          <p class="limits" data-i18n="plan.starter.limits">200 products · 3 users · 1,000 orders a month</p>
+          <ul>
+            <li data-i18n="plan.all.1">Storefront, catalogue and orders</li>
+            <li data-i18n="plan.all.2">Stock per branch, bins, ledger and counts</li>
+            <li data-i18n="plan.all.3">Customers, segments and price lists</li>
+            <li data-i18n="plan.all.4">Reports and analytics</li>
+            <li data-i18n="plan.all.5">AI sales agent on WhatsApp and Telegram</li>
+            <li data-i18n="plan.all.6">Automations and Control Center</li>
+          </ul>
+        </article>
+        <article class="plan featured">
+          <h3 data-i18n="plan.growth">Growth</h3>
+          <p class="limits" data-i18n="plan.growth.limits">2,000 products · 10 users · 10,000 orders a month</p>
+          <ul>
+            <li data-i18n="plan.more">Everything in Starter, with room for a team and a busier store.</li>
+            <li data-i18n="plan.growth.1">More branches and more staff accounts</li>
+            <li data-i18n="plan.growth.2">Higher order volume before any limit applies</li>
+            <li data-i18n="plan.growth.3">Scheduled reports and usage review</li>
+          </ul>
+        </article>
+        <article class="plan">
+          <h3 data-i18n="plan.business">Business</h3>
+          <p class="limits" data-i18n="plan.business.limits">20,000 products · 50 users · 100,000 orders a month</p>
+          <ul>
+            <li data-i18n="plan.more2">Everything in Growth, for a larger operation.</li>
+            <li data-i18n="plan.business.1">The highest limits the platform offers today</li>
+            <li data-i18n="plan.business.2">Finance and multi-branch operations switched on during setup</li>
+            <li data-i18n="plan.business.3">Developer access for your own integrations</li>
+          </ul>
+        </article>
+      </div>
+      <p class="plans-note" data-i18n="plans.note">Modules such as finance are switched on per company when the account is set up, so a plan shows what a company can reach, not what it is forced to use.</p>
+    </div>
+  </section>
+
+  <section class="section" id="start">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="start.eyebrow">Create your company</p>
+        <h2 data-i18n="start.title">How a company gets set up.</h2>
+        <p class="lead" data-i18n="start.lead">Self-service signup is not open yet. Companies are created with us while the product is in limited use, and the demo is open to anyone in the meantime.</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <span class="num">1</span>
+          <h3 data-i18n="start.1.h">Open the demo</h3>
+          <p data-i18n="start.1.p">See the platform on sample data, including the screens for a module you are considering.</p>
+        </article>
+        <article class="step">
+          <span class="num">2</span>
+          <h3 data-i18n="start.2.h">Tell us what you sell</h3>
+          <p data-i18n="start.2.p">We create the company, switch on the modules you need and import the catalogue, customers and opening stock from a sheet, a CSV or your current system.</p>
+        </article>
+        <article class="step">
+          <span class="num">3</span>
+          <h3 data-i18n="start.3.h">Go live</h3>
+          <p data-i18n="start.3.p">Your storefront, your channels and accounts for the team, with the owner's account holding the permissions.</p>
+        </article>
+      </div>
+      <div class="hero-ctas" id="contact">
+        <a class="btn btn-primary" href="https://omarmohamedalawa.github.io/ows-labs-website/#/contact" target="_blank" rel="noopener" data-i18n="cta.contact">Start with a conversation</a>
+        <a class="btn btn-ghost" href="https://ows-intelligence-demo.onrender.com/demo/owner" target="_blank" rel="noopener" data-i18n="cta.demo2">Open the demo first</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand"><span class="brand-mark">OWS</span><span class="brand-name">Intelligence</span></a>
+        <p data-i18n="foot.tag">The business platform from OWS Solutions: storefront, orders, stock, books and an AI sales agent on one set of records.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="foot.c1">Product</h4>
+        <a href="#what" data-i18n="nav.what">What it does</a>
+        <a href="#modules" data-i18n="nav.modules">Modules</a>
+        <a href="#ai" data-i18n="nav.ai">AI agent</a>
+        <a href="#plans" data-i18n="nav.plans">Plans</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="foot.c2">Get started</h4>
+        <a href="https://ows-intelligence-demo.onrender.com/demo/owner" target="_blank" rel="noopener" data-i18n="nav.demo">Live demo</a>
+        <a href="#start" data-i18n="nav.start">Create a company</a>
+        <a href="https://omarmohamedalawa.github.io/ows-labs-website/#/contact" target="_blank" rel="noopener" data-i18n="foot.contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="foot.c3">Company</h4>
+        <a href="https://omarmohamedalawa.github.io/ows-labs-website/" target="_blank" rel="noopener">OWS Solutions</a>
+        <a href="https://omarmohamedalawa.github.io/ows-tour-site/" target="_blank" rel="noopener">OWS Tour</a>
+        <a href="https://omarmohamedalawa.github.io/ows-labs-website/#/privacy" target="_blank" rel="noopener" data-i18n="foot.privacy">Privacy</a>
+        <a href="https://omarmohamedalawa.github.io/ows-labs-website/#/terms" target="_blank" rel="noopener" data-i18n="foot.terms">Terms</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-i18n="foot.legal">© 2026 OWS Solutions. Screenshots show the live demo with sample data.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="i18n.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
