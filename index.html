@@ -18,7 +18,7 @@
 try{var q=new URLSearchParams(location.search);var l=q.get("lang");if(l!=="ar"&&l!=="en"){l=localStorage.getItem("owsi-lang")||"en";}var r=document.documentElement;r.setAttribute("lang",l);r.setAttribute("dir",l==="ar"?"rtl":"ltr");if(l==="ar"){r.className="lang-boot";setTimeout(function(){r.className="";},2500);}var t=q.get("theme");if(t!=="light"&&t!=="dark"){var s=localStorage.getItem("owsi-theme-set"),st=localStorage.getItem("owsi-theme");t=(s==="1"&&(st==="dark"||st==="light"))?st:"dark";}r.setAttribute("data-theme",t);r.style.background=t==="dark"?"#0b0b0c":"#f5f0e8";}catch(e){}</script>
 <style>html.lang-boot body{visibility:hidden}</style>
 <link rel="stylesheet" href="styles.css?v=3">
-<link rel="stylesheet" href="ows-header.css?v=6c697cfb">
+<link rel="stylesheet" href="ows-header.css?v=e2c9d0cb">
 <link rel="stylesheet" href="theme.css?v=1">
   <link rel="stylesheet" href="media.css?v=1">
   <link rel="stylesheet" href="walk.css?v=2">
@@ -27,7 +27,7 @@ try{var q=new URLSearchParams(location.search);var l=q.get("lang");if(l!=="ar"&&
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a href="#top" class="brand" aria-label="OWS Intelligence home">
+    <a href="#top" class="brand brand--short" aria-label="OWS Intelligence home">
       <span class="brand-mark">OWS</span><span class="brand-name">Intelligence</span>
     </a>
     <nav class="main-nav" id="mainNav" aria-label="Main">
