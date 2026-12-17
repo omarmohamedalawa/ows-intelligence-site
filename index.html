@@ -21,6 +21,7 @@ try{var q=new URLSearchParams(location.search);var l=q.get("lang");if(l!=="ar"&&
 <link rel="stylesheet" href="ows-header.css?v=1">
 <link rel="stylesheet" href="theme.css?v=1">
   <link rel="stylesheet" href="media.css?v=1">
+  <link rel="stylesheet" href="walk.css?v=1">
 </head>
 <body>
 
@@ -193,7 +194,97 @@ try{var q=new URLSearchParams(location.search);var l=q.get("lang");if(l!=="ar"&&
     </div>
   </section>
 
-  <section class="section" id="ai">
+    <section class="section" id="walk">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="walk.eyebrow">A look inside</p>
+        <h2 data-i18n="walk.title">The screens you will actually open.</h2>
+        <p class="lead" data-i18n="walk.lead">Seven screens carry the working day, and every image below is a real capture of the product running on sample data, not a drawing.</p>
+      </div>
+      <div class="walk">
+      <article class="walk-row">
+        <div class="shot walk-shot">
+          <div class="shot-bar"><i></i><i></i><i></i><span>Overview</span></div>
+          <img src="walk-overview.png" width="1440" height="900" loading="lazy" decoding="async" alt="" aria-label="The overview screen: today's revenue, confirmed orders, average order value, customers, stock alerts and the orders by status." data-i18n-aria="walk.overview.alt">
+        </div>
+        <div class="walk-copy">
+          <p class="walk-num">01</p>
+          <h3 data-i18n="walk.overview.h">The morning look</h3>
+          <p data-i18n="walk.overview.p">Today's revenue, the orders that came in and anything running low on the shelf. One screen answers what happened yesterday and what needs you today.</p>
+        </div>
+      </article>
+      <article class="walk-row">
+        <div class="shot walk-shot">
+          <div class="shot-bar"><i></i><i></i><i></i><span>Orders</span></div>
+          <img src="walk-orders.png" width="1440" height="900" loading="lazy" decoding="async" alt="" aria-label="The orders screen: order numbers with status, total and items, and the actions to process, ship, cancel or handle each one." data-i18n-aria="walk.orders.alt">
+        </div>
+        <div class="walk-copy">
+          <p class="walk-num">02</p>
+          <h3 data-i18n="walk.orders.h">Every order and the next step</h3>
+          <p data-i18n="walk.orders.p">Each order with its status, total and items, and the one action it needs: confirm, process, ship, cancel or return. Nothing waits in a chat to be remembered.</p>
+        </div>
+      </article>
+      <article class="walk-row">
+        <div class="shot walk-shot">
+          <div class="shot-bar"><i></i><i></i><i></i><span>Products</span></div>
+          <img src="walk-products.png" width="1440" height="900" loading="lazy" decoding="async" alt="" aria-label="The products screen: a product list with price, cost, on hand, reserved and available stock, and buttons to adjust the count." data-i18n-aria="walk.products.alt">
+        </div>
+        <div class="walk-copy">
+          <p class="walk-num">03</p>
+          <h3 data-i18n="walk.products.h">What you sell, and what is left</h3>
+          <p data-i18n="walk.products.p">Products with their variants, pictures and prices, and the stock for each branch next to them. Adjust a count and the change is written in the stock record, so the number you see is the number that moved.</p>
+        </div>
+      </article>
+      <article class="walk-row">
+        <div class="shot walk-shot">
+          <div class="shot-bar"><i></i><i></i><i></i><span>Customers</span></div>
+          <img src="walk-customers.png" width="1440" height="900" loading="lazy" decoding="async" alt="" aria-label="The customers screen: RFM segments with counts, and a customer list with name, phone, address and number of orders." data-i18n-aria="walk.customers.alt">
+        </div>
+        <div class="walk-copy">
+          <p class="walk-num">04</p>
+          <h3 data-i18n="walk.customers.h">Who buys, and who stopped</h3>
+          <p data-i18n="walk.customers.p">Every customer with the phone and address their orders went to, and the orders themselves. They are sorted into segments - champions, loyal, new, at risk, lost - so you know who to call this week.</p>
+        </div>
+      </article>
+      <article class="walk-row">
+        <div class="shot walk-shot">
+          <div class="shot-bar"><i></i><i></i><i></i><span>Analytics</span></div>
+          <img src="walk-analytics.png" width="1440" height="900" loading="lazy" decoding="async" alt="" aria-label="The analytics screen: revenue, orders, average order value, items sold, new and repeat customers, cancel rate, stock value, gross profit and margin, with a period comparison." data-i18n-aria="walk.analytics.alt">
+        </div>
+        <div class="walk-copy">
+          <p class="walk-num">05</p>
+          <h3 data-i18n="walk.analytics.h">The numbers without an export</h3>
+          <p data-i18n="walk.analytics.p">Revenue, orders, average order value, items sold, new against repeat customers, stock value and margin over a period, each compared with the period before it. Export the orders as a file when your accountant asks.</p>
+        </div>
+      </article>
+      <article class="walk-row">
+        <div class="shot walk-shot">
+          <div class="shot-bar"><i></i><i></i><i></i><span>Automations</span></div>
+          <img src="walk-automations.png" width="1440" height="900" loading="lazy" decoding="async" alt="" aria-label="The automations screen: a visual workflow builder with a when trigger, if conditions, and a then action." data-i18n-aria="walk.automations.alt">
+        </div>
+        <div class="walk-copy">
+          <p class="walk-num">06</p>
+          <h3 data-i18n="walk.automations.h">The work that runs itself</h3>
+          <p data-i18n="walk.automations.p">When something happens, if the conditions hold, then act: send a notification, tag the customer, call a webhook or message Telegram. Low stock, a failed sync and a handover to a person arrive switched on.</p>
+        </div>
+      </article>
+      <article class="walk-row">
+        <div class="shot walk-shot">
+          <div class="shot-bar"><i></i><i></i><i></i><span>WhatsApp</span></div>
+          <img src="intel-ai-chat%20(5).png" width="1672" height="941" loading="lazy" decoding="async" alt="" aria-label="A shopkeeper in a plain t-shirt holding a phone over the shop counter so a customer can read it, the lit screen showing the customer's messages, the agent's reply and a product card with a price." data-i18n-aria="walk.agent.alt">
+        </div>
+        <div class="walk-copy">
+          <p class="walk-num">07</p>
+          <h3 data-i18n="walk.agent.h">It answers, and you take over</h3>
+          <p data-i18n="walk.agent.p">The agent replies on WhatsApp and Telegram from your own catalogue, prices and order history, and it quotes, checks an order and suggests an alternative. Replies wait for a person until you turn auto-reply on, and anything it cannot settle comes to your team with the conversation.</p>
+        </div>
+      </article>
+      </div>
+      <p class="walk-more" data-i18n="walk.more">Also inside: branches and transfers between them, pricing rules (quantity tiers, promo codes, bundles), procurement from supplier to purchase order and receiving, connectors for Google Sheet, CSV, REST, Odoo and SQL, the copilot that answers questions about your own numbers, and the Control Center for settings, team and scheduled reports.</p>
+    </div>
+  </section>
+
+<section class="section" id="ai">
     <div class="wrap split">
       <div>
         <p class="eyebrow" data-i18n="ai.eyebrow">The AI layer</p>
@@ -249,39 +340,7 @@ try{var q=new URLSearchParams(location.search);var l=q.get("lang");if(l!=="ar"&&
     </div>
   </section>
 
-  <section class="section" id="inside">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow" data-i18n="inside.eyebrow">Inside the product</p>
-        <h2 data-i18n="inside.title">Captured from the live demo, not drawn.</h2>
-        <p class="lead" data-i18n="inside.lead">Every image on this page is a screenshot of the running product with its sample data.</p>
-      </div>
-      <div class="gallery">
-        <figure>
-          <div class="shot">
-            <div class="shot-bar"><i></i><i></i><i></i><span>Orders</span></div>
-            <img src="shot-orders.png" width="1356" height="847" alt="The orders screen: order numbers with status, total, items and actions to process, ship, cancel or return.">
-          </div>
-          <figcaption data-i18n="inside.1">Orders with their status, total and items, and the next action on each one.</figcaption>
-        </figure>
-        <figure>
-          <div class="shot">
-            <div class="shot-bar"><i></i><i></i><i></i><span>Analytics</span></div>
-            <img src="shot-analytics.png" width="1356" height="847" alt="The analytics screen: revenue, orders, average order value, items sold, new and repeat customers, cancel rate, stock value, gross profit and margin.">
-          </div>
-          <figcaption data-i18n="inside.2">Revenue, margin, stock value and repeat customers over a chosen period, compared with the one before it.</figcaption>
-        </figure>
-        <figure>
-          <div class="shot">
-            <div class="shot-bar"><i></i><i></i><i></i><span>Customers</span></div>
-            <img src="shot-customers.png" width="1356" height="847" alt="The customers screen with RFM segments (champions, loyal, new, at risk, lost) and a customer list with phone, address and order count.">
-          </div>
-          <figcaption data-i18n="inside.3">Customers sorted into segments, with the phone and address the orders were delivered to.</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
+  
   <section class="section" id="demo">
     <div class="wrap">
       <div class="band">
