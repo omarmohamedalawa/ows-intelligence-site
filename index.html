@@ -17,7 +17,7 @@
    so a visitor never sees the English copy flash first. */
 try{var q=new URLSearchParams(location.search);var l=q.get("lang");if(l!=="ar"&&l!=="en"){l=localStorage.getItem("owsi-lang")||"en";}var r=document.documentElement;r.setAttribute("lang",l);r.setAttribute("dir",l==="ar"?"rtl":"ltr");if(l==="ar"){r.className="lang-boot";setTimeout(function(){r.className="";},2500);}var t=q.get("theme");if(t!=="light"&&t!=="dark"){var s=localStorage.getItem("owsi-theme-set"),st=localStorage.getItem("owsi-theme");t=(s==="1"&&(st==="dark"||st==="light"))?st:"dark";}r.setAttribute("data-theme",t);r.style.background=t==="dark"?"#0b0b0c":"#f5f0e8";}catch(e){}</script>
 <style>html.lang-boot body{visibility:hidden}</style>
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=5ad89c0d">
 <link rel="stylesheet" href="ows-header.css?v=e2c9d0cb">
 <link rel="stylesheet" href="theme.css?v=1">
   <link rel="stylesheet" href="media.css?v=1">
@@ -468,11 +468,12 @@ try{var q=new URLSearchParams(location.search);var l=q.get("lang");if(l!=="ar"&&
     </div>
     <div class="footer-bottom">
       <span data-i18n="foot.legal">© 2026 OWS Solutions. Screenshots show the live demo with sample data.</span>
+      <p class="support-line"><span data-i18n="foot.support">Support</span>: <a href="mailto:owssolutions.support@gmail.com" dir="ltr">owssolutions.support@gmail.com</a></p>
     </div>
   </div>
 </footer>
 
-<script src="i18n.js?v=2"></script>
-<script src="app.js?v=3"></script>
+<script src="i18n.js?v=9e1d4313"></script>
+<script src="app.js?v=0b7eb02f"></script>
 </body>
    </html>
