@@ -11,3 +11,39 @@
   .walk-row { grid-template-columns: 1fr; gap: 1rem; }
   .walk-row:nth-child(even) .walk-shot { order: 0; }
 }
+
+/* Arabic: the demo has its own Arabic interface, so on the Arabic page the same six
+   screens are shown in Arabic, and the browser-chrome label above each one is Arabic
+   too. Kept in CSS so the markup stays single-source. Row 7 is the photograph. */
+html[lang="ar"] .walk-row:nth-child(-n+6) .shot img,
+html[dir="rtl"] .walk-row:nth-child(-n+6) .shot img { display: none; }
+
+html[lang="ar"] .walk-row .shot::after,
+html[dir="rtl"] .walk-row .shot::after {
+  content: ""; display: block; width: 100%; aspect-ratio: 1356 / 847;
+  background-repeat: no-repeat; background-position: center; background-size: cover;
+}
+html[lang="ar"] .walk-row:nth-child(7) .shot::after,
+html[dir="rtl"] .walk-row:nth-child(7) .shot::after { content: none; }
+html[lang="ar"] .walk-row:nth-child(1) .shot::after,
+html[dir="rtl"] .walk-row:nth-child(1) .shot::after { background-image: url("walk-overview-ar.png"); }
+html[lang="ar"] .walk-row:nth-child(2) .shot::after,
+html[dir="rtl"] .walk-row:nth-child(2) .shot::after { background-image: url("walk-orders-ar.png"); }
+html[lang="ar"] .walk-row:nth-child(3) .shot::after,
+html[dir="rtl"] .walk-row:nth-child(3) .shot::after { background-image: url("walk-products-ar.png"); }
+html[lang="ar"] .walk-row:nth-child(4) .shot::after,
+html[dir="rtl"] .walk-row:nth-child(4) .shot::after { background-image: url("walk-customers-ar.png"); }
+html[lang="ar"] .walk-row:nth-child(5) .shot::after,
+html[dir="rtl"] .walk-row:nth-child(5) .shot::after { background-image: url("walk-analytics-ar.png"); }
+html[lang="ar"] .walk-row:nth-child(6) .shot::after,
+html[dir="rtl"] .walk-row:nth-child(6) .shot::after { background-image: url("walk-automations-ar.png"); }
+
+html[lang="ar"] .walk-row .shot-bar span,
+html[dir="rtl"] .walk-row .shot-bar span { font-size: 0; }
+html[lang="ar"] .walk-row:nth-child(1) .shot-bar span::after { content: "نظرة عامة"; font-size: 12px; }
+html[lang="ar"] .walk-row:nth-child(2) .shot-bar span::after { content: "الأوردرات"; font-size: 12px; }
+html[lang="ar"] .walk-row:nth-child(3) .shot-bar span::after { content: "المنتجات"; font-size: 12px; }
+html[lang="ar"] .walk-row:nth-child(4) .shot-bar span::after { content: "العملاء"; font-size: 12px; }
+html[lang="ar"] .walk-row:nth-child(5) .shot-bar span::after { content: "التحليلات"; font-size: 12px; }
+html[lang="ar"] .walk-row:nth-child(6) .shot-bar span::after { content: "الأتمتة"; font-size: 12px; }
+html[lang="ar"] .walk-row:nth-child(7) .shot-bar span::after { content: "واتساب"; font-size: 12px; }
