@@ -17,7 +17,8 @@
    so a visitor never sees the English copy flash first. */
 try{var q=new URLSearchParams(location.search);var l=q.get("lang");if(l!=="ar"&&l!=="en"){l=localStorage.getItem("owsi-lang")||"en";}var r=document.documentElement;r.setAttribute("lang",l);r.setAttribute("dir",l==="ar"?"rtl":"ltr");if(l==="ar"){r.className="lang-boot";setTimeout(function(){r.className="";},2500);}var t=q.get("theme");if(t!=="light"&&t!=="dark"){var s=localStorage.getItem("owsi-theme-set"),st=localStorage.getItem("owsi-theme");t=(s==="1"&&(st==="dark"||st==="light"))?st:"dark";}r.setAttribute("data-theme",t);r.style.background=t==="dark"?"#0b0b0c":"#f5f0e8";}catch(e){}</script>
 <style>html.lang-boot body{visibility:hidden}</style>
-<link rel="stylesheet" href="styles.css?v=2">
+<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="ows-header.css?v=1">
 <link rel="stylesheet" href="theme.css?v=1">
   <link rel="stylesheet" href="media.css?v=1">
 </head>
@@ -35,7 +36,7 @@ try{var q=new URLSearchParams(location.search);var l=q.get("lang");if(l!=="ar"&&
       <a href="#demo" data-i18n="nav.demo">Live demo</a>
       <a href="#plans" data-i18n="nav.plans">Plans</a>
       <a href="#start" data-i18n="nav.start">Create a company</a>
-      <a href="#contact" class="nav-cta-mobile btn btn-primary btn-nav" data-i18n="cta.start">Create your company</a>
+      <a href="#contact" class="nav-cta" data-i18n="cta.start">Create your company</a>
     </nav>
     <div class="header-actions">
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme" data-i18n-aria="aria.theme">
@@ -43,8 +44,8 @@ try{var q=new URLSearchParams(location.search);var l=q.get("lang");if(l!=="ar"&&
         <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.4 8.4 0 1 0 10.2 10.2z"/></svg>
       </button>
       <button class="lang-toggle" id="langToggle" type="button" aria-label="Switch to Arabic" data-i18n-aria="aria.lang">العربية</button>
-      <a href="#contact" class="btn btn-primary btn-nav" data-i18n="cta.start">Create your company</a>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menu" aria-expanded="false" data-i18n-aria="aria.menu">
+      <a href="#contact" class="nav-cta" data-i18n="cta.start">Create your company</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mainNav" data-i18n-aria="aria.menu">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -429,6 +430,6 @@ try{var q=new URLSearchParams(location.search);var l=q.get("lang");if(l!=="ar"&&
 </footer>
 
 <script src="i18n.js?v=2"></script>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

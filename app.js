@@ -100,6 +100,12 @@
           menuBtn.setAttribute("aria-expanded", "false");
         });
       });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          nav.classList.remove("open");
+          menuBtn.setAttribute("aria-expanded", "false");
+        }
+      });
     }
   });
 })();
