@@ -2,7 +2,8 @@
    Same family as OWS Solutions and OWS Tour: same type, same layout, same pill buttons,
    same token names. What changes is the palette: a cool slate-and-teal identity instead of
    the company's warm paper and gold, so the product reads as its own thing at a glance.
-   This file only overrides tokens, so styles.css stays shared. */
+   This file only overrides tokens, so styles.css stays shared and its gold tokens stay
+   in place, unused. */
 
 :root {
   --ink: #0c1a1f;
@@ -30,8 +31,11 @@
   --shadow: rgba(6,26,31,.08);
 }
 
+/* Dark runs teal in two steps, the way the company site runs gold in two steps:
+   a deeper teal for anything filled or large (#2dd4bf), and the pale mint (#5eead4)
+   only for small text, hairlines and focus rings where it has to read on near-black. */
 html[data-theme="dark"] {
-  --brand: #5ad1c5;
+  --brand: #5eead4;
   --ink: #e9f4f3;
   --ink-2: #cfe3e1;
   --muted: #93aaa9;
@@ -42,13 +46,13 @@ html[data-theme="dark"] {
   --bg-alt: #0b171a;
   --surface: #0f1c1f;
   --header-bg: rgba(6,15,18,.92);
-  --accent: #5eead4;
-  --accent-dark: #99f6e4;
+  --accent: #2dd4bf;
+  --accent-dark: #5eead4;
   --accent-line: #5eead4;
-  --accent-soft: rgba(79,209,197,.14);
+  --accent-soft: rgba(45,212,191,.14);
   --accent-text: #5eead4;
   --on-gold: #04191a;
-  --card-hover: rgba(79,209,197,.45);
+  --card-hover: rgba(45,212,191,.45);
   --footer-bg: #050d10;
   --footer-text: #93aaa9;
   --footer-heading: #e9f4f3;
@@ -59,11 +63,11 @@ html[data-theme="dark"] {
 /* The hero light pool follows the accent, in both themes and both directions. */
 .hero { background: radial-gradient(1100px 420px at 78% -8%, var(--accent-soft), transparent 62%); }
 html[dir="rtl"] .hero { background: radial-gradient(1100px 420px at 22% -8%, var(--accent-soft), transparent 62%); }
-html[data-theme="dark"] .hero { background: radial-gradient(1100px 420px at 78% -8%, rgba(79,209,197,.10), transparent 62%); }
-html[dir="rtl"][data-theme="dark"] .hero { background: radial-gradient(1100px 420px at 22% -8%, rgba(79,209,197,.10), transparent 62%); }
+html[data-theme="dark"] .hero { background: radial-gradient(1100px 420px at 78% -8%, rgba(45,212,191,.10), transparent 62%); }
+html[dir="rtl"][data-theme="dark"] .hero { background: radial-gradient(1100px 420px at 22% -8%, rgba(45,212,191,.10), transparent 62%); }
 
 /* Button and card shadows were tuned for the gold accent. */
 .btn-primary { box-shadow: 0 14px 34px -18px rgba(15,123,115,.75); }
 .btn-primary:hover { box-shadow: 0 8px 20px rgba(15,123,115,.28); }
-html[data-theme="dark"] .btn-primary { box-shadow: 0 14px 34px -18px rgba(79,209,197,.55); }
-html[data-theme="dark"] .btn-primary:hover { box-shadow: 0 18px 40px -18px rgba(79,209,197,.65); }
+html[data-theme="dark"] .btn-primary { box-shadow: 0 14px 34px -18px rgba(45,212,191,.45); }
+html[data-theme="dark"] .btn-primary:hover { box-shadow: 0 18px 40px -18px rgba(45,212,191,.55); }
