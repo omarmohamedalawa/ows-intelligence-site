@@ -1,0 +1,13 @@
+/* Walkthrough: one real screen per module, with a short plain explanation beside it.
+   Replaces the old gallery; the images are still captures of the running product. */
+.walk { display: grid; gap: 2.8rem; margin-top: 2.4rem; }
+.walk-row { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 2.2rem; align-items: center; }
+.walk-row:nth-child(even) .walk-shot { order: 2; }
+.walk-num { margin: 0 0 .35rem; font-size: .72rem; letter-spacing: .14em; font-weight: 600; color: var(--accent); }
+.walk-copy h3 { margin: 0 0 .6rem; font-size: 1.2rem; }
+.walk-copy p { margin: 0; color: var(--muted); line-height: 1.7; max-width: 46ch; }
+.walk-more { margin: 2.2rem 0 0; color: var(--muted); font-size: .92rem; line-height: 1.7; max-width: 78ch; }
+@media (max-width: 900px) {
+  .walk-row { grid-template-columns: 1fr; gap: 1rem; }
+  .walk-row:nth-child(even) .walk-shot { order: 0; }
+}
